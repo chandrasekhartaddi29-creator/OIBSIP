@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Taddi Chandrasekhar — MCA, JNTU GV, Vizianagaram (2026). Interested in Software Development, Python, Java, AI Engineering, and Web Development.">
+  <meta name="author" content="Taddi Chandrasekhar">
+  <title>Taddi Chandrasekhar | Software &amp; AI Engineering Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Top Scroll Progress Indicator (updated by script.js) -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Accessible Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- =====================================================================
+       NAVIGATION BAR
+       Sticky white translucent header with active section tracking
+       ===================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Taddi Chandrasekhar Home">
+        <span class="brand-monogram" aria-hidden="true">TC</span>
+        <span class="brand-name">Taddi <span>Chandrasekhar</span></span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="site-nav"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#internship" class="nav-link">Internship</a></li>
+          <li><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li><a href="#contact" class="nav-link nav-link-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ===================================================================
+         1. HOME / HERO SECTION
+         =================================================================== -->
+    <section id="home" class="hero">
+      <div class="hero-bg-pattern" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow eyebrow-light">
+            <span class="status-dot" aria-hidden="true"></span>
+            Welcome to My Portfolio
+          </p>
+
+          <h1 class="hero-title">
+            Hi, I&rsquo;m <span class="text-gradient">Taddi Chandrasekhar</span>
+          </h1>
+
+          <p class="hero-role">
+            Focused on
+            <span class="typing-wrapper">
+              <span id="typing-role">Software Development</span><span class="typing-cursor" aria-hidden="true">|</span>
+            </span>
+          </p>
+
+          <p class="hero-description">
+            Master of Computer Applications (MCA) graduate from JNTU GV, Vizianagaram (2026), building a strong foundation across Python, Java, AI/RAG engineering, and modern responsive web development.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary btn-lg">
+              View Projects
+              <svg class="btn-icon" viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true">
+                <path d="M4.167 10H15.833M15.833 10L10.833 5M15.833 10L10.833 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-outline-light btn-lg">Contact Me</a>
+          </div>
+
+          <ul class="hero-tags" aria-label="Core profile highlights">
+            <li>MCA &middot; 2026</li>
+            <li>JNTU GV, Vizianagaram</li>
+            <li>AI &amp; Web Development</li>
+          </ul>
+        </div>
+
+        <!-- Developer Profile Snapshot Card (strictly factual details) -->
+        <aside class="hero-card-wrap" aria-label="Profile overview card">
+          <div class="profile-card">
+            <div class="profile-card-bar">
+              <div class="window-dots" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <span class="window-label">profile.json</span>
+              <span class="window-badge">Portfolio</span>
+            </div>
+
+            <div class="profile-card-head">
+              <div class="avatar-ring" aria-hidden="true">
+                <span>TC</span>
+              </div>
+              <div>
+                <h2 class="profile-card-name">Taddi Chandrasekhar</h2>
+                <p class="profile-card-sub">MCA &ndash; JNTU GV, Vizianagaram (2026)</p>
+              </div>
+            </div>
+
+            <pre class="profile-code" aria-label="Summary of education, skills, and interests"><code><span class="tok-brace">{</span>
+  <span class="tok-key">"qualification"</span>: <span class="tok-str">"MCA (2026)"</span>,
+  <span class="tok-key">"institution"</span>: <span class="tok-str">"JNTU GV, Vizianagaram"</span>,
+  <span class="tok-key">"internship"</span>: <span class="tok-str">"Adhoc Solutions"</span>,
+  <span class="tok-key">"interests"</span>: <span class="tok-brace">[</span>
+    <span class="tok-str">"Software Development"</span>,
+    <span class="tok-str">"Python &amp; Java"</span>,
+    <span class="tok-str">"AI Engineering"</span>,
+    <span class="tok-str">"Web Development"</span>
+  <span class="tok-brace">]</span>
+<span class="tok-brace">}</span></code></pre>
+
+            <div class="profile-card-footer">
+              <div class="mini-stat">
+                <strong>8</strong>
+                <span>Core Skills</span>
+              </div>
+              <div class="mini-stat">
+                <strong>3</strong>
+                <span>Projects</span>
+              </div>
+              <div class="mini-stat">
+                <strong>1</strong>
+                <span>Internship</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         2. ABOUT ME SECTION
+         =================================================================== -->
+    <section id="about" class="section section-white">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">About Me</p>
+          <h2 class="section-title">Aspiring Software &amp; AI Engineer</h2>
+          <p class="section-subtitle">
+            Combining computer applications fundamentals with hands-on web development and intelligent system exploration.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p class="lead-text">
+              I am <strong>Taddi Chandrasekhar</strong>, an MCA graduate from <strong>JNTU GV, Vizianagaram (2026)</strong>, passionate about crafting clean software solutions and purposeful web experiences.
+            </p>
+            <p>
+              My career interests span <strong>Software Development</strong>, <strong>Python</strong>, <strong>Java</strong>, <strong>AI Engineering</strong>, and <strong>Web Development</strong>. I enjoy working across core programming languages, database management systems, and emerging Retrieval-Augmented Generation (RAG) workflows alongside modern frontend technologies.
+            </p>
+            <p>
+              Through academic and internship work &mdash; including my Cloud Computing Internship at <strong>Adhoc Solutions</strong> and my Oasis Infobyte Web Development Internship &mdash; I am focused on sharpening practical problem-solving skills and building reliable, responsive digital projects.
+            </p>
+
+            <div class="about-interest-pills" aria-label="Career interests">
+              <span class="pill">Software Development</span>
+              <span class="pill">Python</span>
+              <span class="pill">Java</span>
+              <span class="pill">AI Engineering</span>
+              <span class="pill">Web Development</span>
+            </div>
+          </div>
+
+          <div class="about-summary-card reveal">
+            <h3 class="summary-heading">Quick Profile</h3>
+            <dl class="summary-list">
+              <div class="summary-row">
+                <dt>Full Name</dt>
+                <dd>Taddi Chandrasekhar</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Qualification</dt>
+                <dd>MCA (Completed in 2026)</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Institution</dt>
+                <dd>JNTU GV, Vizianagaram</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Internship</dt>
+                <dd>Cloud Computing, Adhoc Solutions</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Focus Areas</dt>
+                <dd>Software, Python, Java, AI/RAG &amp; Web</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Portfolio Track</dt>
+                <dd>Oasis Infobyte &ndash; Level 1, Task 2</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         3. SKILLS SECTION
+         Interactive category filter (All / Languages / Web / Data & AI)
+         =================================================================== -->
+    <section id="skills" class="section section-tint">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Technical Skills</p>
+          <h2 class="section-title">Languages, Web &amp; AI Foundations</h2>
+          <p class="section-subtitle">
+            Core technologies and computer science fundamentals I work with and continue to strengthen.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="group" aria-label="Filter skills by category">
+          <button type="button" class="filter-btn active" data-skill-filter="all" aria-pressed="true">All Skills</button>
+          <button type="button" class="filter-btn" data-skill-filter="languages" aria-pressed="false">Languages</button>
+          <button type="button" class="filter-btn" data-skill-filter="web" aria-pressed="false">Web Development</button>
+          <button type="button" class="filter-btn" data-skill-filter="data-ai" aria-pressed="false">Data &amp; AI</button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <article class="skill-card reveal" data-skill-category="languages">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 28 28" width="26" height="26" fill="none">
+                <rect x="4" y="4" width="20" height="20" rx="5" stroke="currentColor" stroke-width="2"/>
+                <path d="M18 11.2A5 5 0 1 0 18 16.8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="skill-name">C</h3>
+            <span class="skill-category">Programming Language</span>
+          </article>
+
+          <article class="skill-card reveal" data-skill-category="languages">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 28 28" width="26" height="26" fill="none">
+                <path d="M7 13H19V17.5C19 20.5 16.5 23 13.5 23H12.5C9.5 23 7 20.5 7 17.5V13Z" stroke="currentColor" stroke-width="2"/>
+                <path d="M19 14H20.8C22.2 14 23.3 15.1 23.3 16.5C23.3 17.9 22.2 19 20.8 19H19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M10.5 9.5C10.5 8 11.8 7.5 11.8 6M15.2 9.5C15.2 8 16.5 7.5 16.5 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="skill-name">Java</h3>
+            <span class="skill-category">Programming Language</span>
+          </article>
+
+          <article class="skill-card reveal" data-skill-category="languages">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 28 28" width="26" height="26" fill="none">
+                <path d="M9.5 12V8.2C9.5 6.4 11 5 12.8 5H15.2C17 5 18.5 6.4 18.5 8.2V11.5C18.5 13 17.3 14.2 15.8 14.2H12.2C10.7 14.2 9.5 15.4 9.5 16.9V19.8C9.5 21.6 11 23 12.8 23H15.2C17 23 18.5 21.6 18.5 19.8V16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="12.5" cy="8.5" r="1.2" fill="currentColor"/>
+                <circle cx="15.5" cy="19.5" r="1.2" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3 class="skill-name">Python</h3>
+            <span class="skill-category">Programming Language</span>
+          </article>
+
+          <article class="skill-card reveal" data-skill-category="web">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 28 28" width="26" height="26" fill="none">
+                <path d="M9.5 9.5L4.5 14L9.5 18.5M18.5 9.5L23.5 14L18.5 18.5M15.8 6.5L12.2 21.5" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="skill-name">HTML</h3>
+            <span class="skill-category">Web Development</span>
+          </article>
+
+          <article class="skill-card reveal" data-skill-category="web">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 28 28" width="26" height="26" fill="none">
+                <rect x="4" y="4.5" width="9" height="9" rx="2.2" stroke="currentColor" stroke-width="2"/>
+                <rect x="15" y="4.5" width="9" height="5.5" rx="2" stroke="currentColor" stroke-width="2"/>
+                <rect x="4" y="15.5" width="9" height="8" rx="2.2" stroke="currentColor" stroke-width="2"/>
+                <rect x="15" y="12.5" width="9" height="11" rx="2.2" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </div>
+            <h3 class="skill-name">CSS</h3>
+            <span class="skill-category">Web Development</span>
+          </article>
+
+          <article class="skill-card reveal" data-skill-category="web">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 28 28" width="26" height="26" fill="none">
+                <path d="M15 4L7 15.5H13.5L12.5 24L21 12H14.5L15 4Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="skill-name">JavaScript</h3>
+            <span class="skill-category">Web Development</span>
+          </article>
+
+          <article class="skill-card reveal" data-skill-category="data-ai">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 28 28" width="26" height="26" fill="none">
+                <ellipse cx="14" cy="7.5" rx="8.5" ry="3.2" stroke="currentColor" stroke-width="2"/>
+                <path d="M5.5 7.5V14C5.5 15.8 9.3 17.2 14 17.2C18.7 17.2 22.5 15.8 22.5 14V7.5" stroke="currentColor" stroke-width="2"/>
+                <path d="M5.5 14V20.5C5.5 22.3 9.3 23.7 14 23.7C18.7 23.7 22.5 22.3 22.5 20.5V14" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </div>
+            <h3 class="skill-name">DBMS</h3>
+            <span class="skill-category">Database Management</span>
+          </article>
+
+          <article class="skill-card reveal" data-skill-category="data-ai">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 28 28" width="26" height="26" fill="none">
+                <circle cx="14" cy="14" r="3.5" stroke="currentColor" stroke-width="2"/>
+                <circle cx="6.5" cy="7.5" r="2.2" stroke="currentColor" stroke-width="1.8"/>
+                <circle cx="21.5" cy="7.5" r="2.2" stroke="currentColor" stroke-width="1.8"/>
+                <circle cx="6.5" cy="20.5" r="2.2" stroke="currentColor" stroke-width="1.8"/>
+                <circle cx="21.5" cy="20.5" r="2.2" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M8.3 9L11.3 11.7M19.7 9L16.7 11.7M8.3 19L11.3 16.3M19.7 19L16.7 16.3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="skill-name">AI/RAG Fundamentals</h3>
+            <span class="skill-category">AI Engineering</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         4. EDUCATION SECTION
+         =================================================================== -->
+    <section id="education" class="section section-white">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Education</p>
+          <h2 class="section-title">Academic Background</h2>
+          <p class="section-subtitle">
+            Structured postgraduate training in computer applications and software foundations.
+          </p>
+        </div>
+
+        <div class="timeline-wrap reveal">
+          <article class="edu-card">
+            <div class="edu-icon-col" aria-hidden="true">
+              <div class="edu-icon">
+                <svg viewBox="0 0 28 28" width="28" height="28" fill="none">
+                  <path d="M14 5L3 10.5L14 16L25 10.5L14 5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                  <path d="M7.5 13V19C7.5 21 10.4 22.5 14 22.5C17.6 22.5 20.5 21 20.5 19V13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M24 11.5V18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </div>
+            </div>
+
+            <div class="edu-body">
+              <div class="edu-top">
+                <span class="edu-year">Completed in 2026</span>
+                <span class="edu-degree-tag">Postgraduate Degree</span>
+              </div>
+              <h3 class="edu-title">Master of Computer Applications (MCA)</h3>
+              <p class="edu-institution">JNTU GV, Vizianagaram</p>
+              <p class="edu-desc">
+                Built core foundations in programming (C, Java, Python), web technologies (HTML, CSS, JavaScript), database management systems (DBMS), and AI/RAG fundamentals aligned with software development and AI engineering.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         5. PROJECTS SECTION
+         Three project cards + accessible detail modal via script.js
+         =================================================================== -->
+    <section id="projects" class="section section-tint">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Selected Projects</p>
+          <h2 class="section-title">Featured Work</h2>
+          <p class="section-subtitle">
+            Academic, campaign-focused, and frontend web projects showcasing AI/RAG exploration and responsive design.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="group" aria-label="Filter projects by domain">
+          <button type="button" class="filter-btn active" data-project-filter="all" aria-pressed="true">All Projects</button>
+          <button type="button" class="filter-btn" data-project-filter="ai" aria-pressed="false">AI / RAG</button>
+          <button type="button" class="filter-btn" data-project-filter="web" aria-pressed="false">Web &amp; Platforms</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Project 1: INFLOW Assistant -->
+          <article class="project-card reveal" data-project-category="ai">
+            <div class="project-banner" aria-hidden="true">
+              <svg viewBox="0 0 360 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="360" height="170" fill="url(#rag-bg)"/>
+                <circle cx="180" cy="85" r="64" stroke="rgba(125,211,252,0.22)" stroke-dasharray="5 5" stroke-width="1.5"/>
+                <line x1="88" y1="54" x2="180" y2="85" stroke="#60A5FA" stroke-opacity="0.55" stroke-width="1.8"/>
+                <line x1="88" y1="118" x2="180" y2="85" stroke="#60A5FA" stroke-opacity="0.55" stroke-width="1.8"/>
+                <line x1="180" y1="85" x2="274" y2="85" stroke="#38BDF8" stroke-width="2.2"/>
+                <rect x="42" y="36" width="84" height="34" rx="8" fill="#132E54" stroke="#3B82F6"/>
+                <text x="84" y="57" text-anchor="middle" fill="#E0F2FE" font-family="Segoe UI, sans-serif" font-size="11" font-weight="600">Retrieval</text>
+                <rect x="42" y="100" width="84" height="34" rx="8" fill="#132E54" stroke="#3B82F6"/>
+                <text x="84" y="121" text-anchor="middle" fill="#E0F2FE" font-family="Segoe UI, sans-serif" font-size="11" font-weight="600">Knowledge</text>
+                <circle cx="180" cy="85" r="24" fill="#2563EB" stroke="#BAE6FD" stroke-width="2"/>
+                <text x="180" y="89" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="10" font-weight="700">RAG</text>
+                <rect x="234" y="66" width="86" height="38" rx="9" fill="#0E3A6E" stroke="#38BDF8"/>
+                <text x="277" y="89" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="11" font-weight="600">Assistant</text>
+                <defs>
+                  <linearGradient id="rag-bg" x1="0" y1="0" x2="360" y2="170" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#071529"/>
+                    <stop offset="1" stop-color="#133466"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+              <span class="project-badge">AI / Hybrid RAG</span>
+            </div>
+
+            <div class="project-content">
+              <h3 class="project-title">INFLOW Assistant</h3>
+              <p class="project-desc">
+                A Hybrid RAG project exploring retrieval-augmented question answering by combining structured retrieval signals with intelligent response generation.
+              </p>
+              <div class="project-tags">
+                <span>Hybrid RAG</span>
+                <span>AI Engineering</span>
+                <span>Assistant</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn-link" data-project-modal="inflow">
+                  View Project Details
+                  <svg viewBox="0 0 18 18" width="15" height="15" fill="none" aria-hidden="true">
+                    <path d="M3.75 9H14.25M14.25 9L9.75 4.5M14.25 9L9.75 13.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Edible Oil Consumption Campaign & Digital Platform -->
+          <article class="project-card reveal" data-project-category="web">
+            <div class="project-banner" aria-hidden="true">
+              <svg viewBox="0 0 360 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="360" height="170" fill="url(#camp-bg)"/>
+                <rect x="46" y="34" width="268" height="106" rx="12" fill="rgba(19,46,84,0.85)" stroke="rgba(125,211,252,0.35)"/>
+                <rect x="64" y="52" width="110" height="10" rx="5" fill="#60A5FA"/>
+                <rect x="64" y="70" width="145" height="7" rx="3.5" fill="rgba(226,232,240,0.35)"/>
+                <rect x="64" y="84" width="120" height="7" rx="3.5" fill="rgba(226,232,240,0.25)"/>
+                <rect x="64" y="102" width="82" height="22" rx="6" fill="#2563EB"/>
+                <path d="M256 56C256 56 234 83 234 99C234 111.15 243.85 121 256 121C268.15 121 278 111.15 278 99C278 83 256 56 256 56Z" fill="rgba(56,189,248,0.25)" stroke="#7DD3FC" stroke-width="2"/>
+                <path d="M249 101L254 106L264 94" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                <defs>
+                  <linearGradient id="camp-bg" x1="0" y1="0" x2="360" y2="170" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#0B1F3A"/>
+                    <stop offset="1" stop-color="#1D4E89"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+              <span class="project-badge">Digital Platform</span>
+            </div>
+
+            <div class="project-content">
+              <h3 class="project-title">National Campaign and Digital Platform for Reducing Edible Oil Consumption</h3>
+              <p class="project-desc">
+                A public awareness campaign and digital platform concept designed to communicate healthier dietary practices and promote reducing edible oil consumption.
+              </p>
+              <div class="project-tags">
+                <span>Digital Platform</span>
+                <span>Campaign</span>
+                <span>Web</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn-link" data-project-modal="edible-oil">
+                  View Project Details
+                  <svg viewBox="0 0 18 18" width="15" height="15" fill="none" aria-hidden="true">
+                    <path d="M3.75 9H14.25M14.25 9L9.75 4.5M14.25 9L9.75 13.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: TechNova Responsive Landing Page -->
+          <article class="project-card reveal" data-project-category="web">
+            <div class="project-banner" aria-hidden="true">
+              <svg viewBox="0 0 360 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="360" height="170" fill="url(#tn-bg)"/>
+                <rect x="44" y="26" width="272" height="118" rx="10" fill="#091B33" stroke="rgba(96,165,250,0.45)"/>
+                <rect x="44" y="26" width="272" height="20" rx="10" fill="#102B52"/>
+                <circle cx="58" cy="36" r="3" fill="#60A5FA"/>
+                <circle cx="68" cy="36" r="3" fill="#38BDF8"/>
+                <circle cx="78" cy="36" r="3" fill="rgba(226,232,240,0.4)"/>
+                <rect x="64" y="64" width="108" height="12" rx="4" fill="#FFFFFF" fill-opacity="0.9"/>
+                <rect x="64" y="82" width="128" height="7" rx="3.5" fill="#93C5FD" fill-opacity="0.65"/>
+                <rect x="64" y="96" width="76" height="18" rx="5" fill="#2563EB"/>
+                <rect x="210" y="58" width="88" height="72" rx="8" fill="#133466" stroke="rgba(125,211,252,0.45)"/>
+                <path d="M222 114L240 96L256 104L284 74" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="284" cy="74" r="3.5" fill="#FFFFFF"/>
+                <defs>
+                  <linearGradient id="tn-bg" x1="0" y1="0" x2="360" y2="170" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#071529"/>
+                    <stop offset="1" stop-color="#1E40AF"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+              <span class="project-badge">HTML5 &amp; CSS3</span>
+            </div>
+
+            <div class="project-content">
+              <h3 class="project-title">TechNova Responsive Landing Page</h3>
+              <p class="project-desc">
+                A modern, responsive technology company landing page built with semantic HTML5 and CSS3 (no JavaScript), featuring Flexbox, Grid, and clean navy-blue aesthetics.
+              </p>
+              <div class="project-tags">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>Responsive UI</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn-link" data-project-modal="technova">
+                  View Project Details
+                  <svg viewBox="0 0 18 18" width="15" height="15" fill="none" aria-hidden="true">
+                    <path d="M3.75 9H14.25M14.25 9L9.75 4.5M14.25 9L9.75 13.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+                <a href="../WebDev-L1-LandingPage/index.html" class="project-live-link">Open Task 1</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         6. INTERNSHIP SECTION
+         =================================================================== -->
+    <section id="internship" class="section section-white">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Experience</p>
+          <h2 class="section-title">Internship</h2>
+          <p class="section-subtitle">
+            Hands-on industry learning in cloud computing environments and practical technology workflows.
+          </p>
+        </div>
+
+        <article class="internship-card reveal">
+          <div class="internship-icon" aria-hidden="true">
+            <svg viewBox="0 0 36 36" width="34" height="34" fill="none">
+              <path d="M9.5 24.5H26.5C29.538 24.5 32 22.038 32 19C32 16.185 29.883 13.864 27.152 13.538C26.535 9.277 22.87 6 18.444 6C13.943 6 10.24 9.393 9.727 13.756C7.59 14.47 6 16.494 6 18.9C6 21.993 7.567 24.5 9.5 24.5Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+              <path d="M13 29.5H23M18 24.5V29.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            </svg>
+          </div>
+
+          <div class="internship-body">
+            <div class="internship-head">
+              <div>
+                <h3 class="internship-role">Cloud Computing Internship</h3>
+                <p class="internship-org">Adhoc Solutions</p>
+              </div>
+              <span class="internship-badge">Internship Experience</span>
+            </div>
+            <p class="internship-desc">
+              Completed a Cloud Computing Internship at <strong>Adhoc Solutions</strong>, gaining practical exposure to foundational cloud computing concepts, structured workflows, and real-world technology practices.
+            </p>
+            <div class="internship-note">
+              <em>Specific duration, tools, or project outcomes can be added here when ready.</em>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         7. CERTIFICATIONS AND HACKATHONS SECTION
+         Strictly no invented certificates or hackathons
+         =================================================================== -->
+    <section id="certifications" class="section section-tint">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Credentials &amp; Events</p>
+          <h2 class="section-title">Certifications &amp; Hackathons</h2>
+          <p class="section-subtitle">
+            Only verified details supplied for this portfolio are displayed here. No unverified entries are listed.
+          </p>
+        </div>
+
+        <div class="empty-grid">
+          <article class="slot-card reveal">
+            <div class="slot-icon" aria-hidden="true">
+              <svg viewBox="0 0 28 28" width="26" height="26" fill="none">
+                <circle cx="14" cy="11" r="6" stroke="currentColor" stroke-width="2"/>
+                <path d="M10.5 16L9 23.5L14 21L19 23.5L17.5 16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="slot-body">
+              <div class="slot-head">
+                <h3>Certifications</h3>
+                <span class="slot-status">Not Yet Listed</span>
+              </div>
+              <p>
+                No certifications were provided to list yet. Add verified course or credential names, issuing organizations, and completion years here when available.
+              </p>
+            </div>
+          </article>
+
+          <article class="slot-card reveal">
+            <div class="slot-icon" aria-hidden="true">
+              <svg viewBox="0 0 28 28" width="26" height="26" fill="none">
+                <path d="M8 5H20V11C20 14.314 17.314 17 14 17C10.686 17 8 14.314 8 11V5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M8 7H5V10C5 11.7 6.3 13 8 13M20 7H23V10C23 11.7 21.7 13 20 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M14 17V21.5M10 23H18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="slot-body">
+              <div class="slot-head">
+                <h3>Hackathons</h3>
+                <span class="slot-status">Not Yet Listed</span>
+              </div>
+              <p>
+                No hackathon entries were provided to list yet. Add verified hackathon names, project roles, and outcomes here when available.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         8. CONTACT SECTION
+         Honest placeholders for missing email & social links + JS form check
+         =================================================================== -->
+    <section id="contact" class="section section-white">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Contact</p>
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-subtitle">
+            Connect for software development, AI engineering, or web development opportunities.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <h3 class="contact-panel-title">Contact Information</h3>
+            <p class="contact-panel-copy">
+              Personal email and social profile URLs were not yet provided. Replace the clearly marked placeholders below in <code>index.html</code> with your verified links.
+            </p>
+
+            <ul class="contact-list">
+              <li class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
+                    <rect x="3" y="5" width="18" height="14" rx="2.5" stroke="currentColor" stroke-width="1.9"/>
+                    <path d="M3.5 7L12 13L20.5 7" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">Email <em class="placeholder-chip">Placeholder</em></span>
+                  <!-- Replace with your real email: <a href="mailto:your-email@example.com">your-email@example.com</a> -->
+                  <span class="contact-value">[Your Email Address]</span>
+                </div>
+              </li>
+
+              <li class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                    <path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5C4.14 3.5 3.25 4.39 3.25 5.5C3.25 6.6 4.14 7.5 5.25 7.5C6.35 7.5 7.25 6.6 7.25 5.5C7.25 4.39 6.35 3.5 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.16 8.22C14.37 8.22 13.48 9.2 13.02 9.93V8.5H9.65C9.7 9.48 9.65 19.5 9.65 19.5H13.02V13.36C13.02 13.02 13.05 12.69 13.15 12.45C13.42 11.78 14.03 11.09 15.07 11.09C16.41 11.09 17.06 12.11 17.06 13.6V19.5H20.44V13.02Z"/>
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">LinkedIn <em class="placeholder-chip">Placeholder</em></span>
+                  <!-- Replace with your real LinkedIn URL -->
+                  <span class="contact-value">[Add LinkedIn Profile URL]</span>
+                </div>
+              </li>
+
+              <li class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                    <path d="M12 2.25C6.615 2.25 2.25 6.615 2.25 12C2.25 16.308 5.044 19.963 8.918 21.253C9.406 21.343 9.584 21.042 9.584 20.783C9.584 20.551 9.575 19.938 9.571 19.124C6.858 19.713 6.286 17.817 6.286 17.817C5.842 16.69 5.203 16.39 5.203 16.39C4.318 15.785 5.27 15.797 5.27 15.797C6.248 15.866 6.763 16.802 6.763 16.802C7.632 18.291 9.043 17.861 9.6 17.612C9.688 16.982 9.94 16.552 10.219 16.308C8.053 16.062 5.776 15.225 5.776 11.49C5.776 10.426 6.156 9.556 6.779 8.874C6.678 8.628 6.344 7.638 6.874 6.298C6.874 6.298 7.692 6.036 9.555 7.297C10.333 7.081 11.167 6.973 11.996 6.969C12.824 6.973 13.659 7.081 14.438 7.297C16.3 6.036 17.116 6.298 17.116 6.298C17.648 7.638 17.314 8.628 17.213 8.874C17.837 9.556 18.215 10.426 18.215 11.49C18.215 15.234 15.934 16.059 13.762 16.3C14.112 16.601 14.423 17.196 14.423 18.106C14.423 19.41 14.411 20.462 14.411 20.783C14.411 21.044 14.587 21.348 15.082 21.252C18.953 19.96 21.745 16.306 21.745 12C21.745 6.615 17.385 2.25 12 2.25Z"/>
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">GitHub <em class="placeholder-chip">Placeholder</em></span>
+                  <!-- Replace with your real GitHub URL -->
+                  <span class="contact-value">[Add GitHub Profile URL]</span>
+                </div>
+              </li>
+            </ul>
+
+            <div class="contact-footer-note">
+              <strong>Education Reference:</strong> MCA &ndash; JNTU GV, Vizianagaram (2026)
+            </div>
+          </div>
+
+          <div class="contact-form-card reveal">
+            <h3 class="form-heading">Send a Message</h3>
+            <p class="form-subtitle">Fill out the form below to preview the validated message flow.</p>
+
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="sender-name">Full Name <span class="req" aria-hidden="true">*</span></label>
+                  <input type="text" id="sender-name" name="name" placeholder="Enter your name" autocomplete="name" required>
+                  <span class="field-error" id="error-name" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="sender-email">Email Address <span class="req" aria-hidden="true">*</span></label>
+                  <input type="email" id="sender-email" name="email" placeholder="you@example.com" autocomplete="email" required>
+                  <span class="field-error" id="error-email" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="sender-subject">Subject <span class="req" aria-hidden="true">*</span></label>
+                <input type="text" id="sender-subject" name="subject" placeholder="Opportunity, collaboration, or question" required>
+                <span class="field-error" id="error-subject" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="sender-message">Message <span class="req" aria-hidden="true">*</span></label>
+                <textarea id="sender-message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                <span class="field-error" id="error-message" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg btn-block">
+                Validate &amp; Preview Message
+                <svg class="btn-icon" viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true">
+                  <path d="M18 2L9 11M18 2L12.5 18L9 11M18 2L2 7.5L9 11" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+
+              <div class="form-feedback" id="form-feedback" role="status" aria-live="polite" hidden></div>
+
+              <p class="form-disclaimer">
+                Frontend demo form only &mdash; connect a backend API or email service to receive live submissions.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       FOOTER
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="brand brand-light">
+            <span class="brand-monogram" aria-hidden="true">TC</span>
+            <span class="brand-name">Taddi <span>Chandrasekhar</span></span>
+          </a>
+          <p class="footer-copy">
+            Personal portfolio built for the Oasis Infobyte Web Development Internship &ndash; Level 1, Task 2 using HTML5, CSS3, and JavaScript.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Sections</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#education">Education</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Portfolio</h4>
+          <ul class="footer-links">
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#internship">Internship</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Social Links</h4>
+          <ul class="footer-links footer-placeholders">
+            <li><span>[LinkedIn URL Placeholder]</span></li>
+            <li><span>[GitHub URL Placeholder]</span></li>
+            <li><span>[Email Placeholder]</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Taddi Chandrasekhar. All rights reserved.</p>
+        <a href="#home" class="back-top-link">
+          Back to top
+          <svg viewBox="0 0 18 18" width="15" height="15" fill="none" aria-hidden="true">
+            <path d="M9 14.25V3.75M9 3.75L4.5 8.25M9 3.75L13.5 8.25" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back-to-Top Button -->
+  <button type="button" class="scroll-top-btn" id="scroll-top-btn" aria-label="Scroll back to top" hidden>
+    <svg viewBox="0 0 20 20" width="20" height="20" fill="none" aria-hidden="true">
+      <path d="M10 15.833V4.167M10 4.167L5 9.167M10 4.167L15 9.167" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+
+  <!-- Accessible Project Details Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-panel" role="document">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">
+        <svg viewBox="0 0 20 20" width="20" height="20" fill="none" aria-hidden="true">
+          <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <span class="modal-eyebrow" id="modal-category">Project</span>
+      <h3 class="modal-title" id="modal-title">Project Title</h3>
+      <p class="modal-description" id="modal-description"></p>
+      <div class="modal-tags" id="modal-tags"></div>
+      <div class="modal-footer-actions" id="modal-actions"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TechNova is a modern technology company specializing in Web Development, UI/UX Design, and Digital Solutions to help businesses build a smarter digital future.">
+  <meta name="author" content="TechNova Solutions">
+  <title>TechNova | Build a Smarter Digital Future</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Accessible Skip Navigation Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- =====================================================================
+       NAVIGATION BAR
+       Sticky header with pure CSS mobile toggle (zero JavaScript)
+       ===================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- Brand Logo -->
+      <a href="#home" class="brand" aria-label="TechNova Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="36" height="36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="36" height="36" rx="10" fill="url(#technova-logo-grad)"/>
+            <path d="M10 13.5H26M18 13.5V25.5" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
+            <path d="M13 22.5L18 17.5L23 22.5" stroke="#7DD3FC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="18" cy="10.2" r="1.8" fill="#7DD3FC"/>
+            <defs>
+              <linearGradient id="technova-logo-grad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#1D4ED8"/>
+                <stop offset="1" stop-color="#0A192F"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">Tech<span>Nova</span></span>
+      </a>
+
+      <!-- Pure CSS Mobile Menu Toggle -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <!-- Navigation Links -->
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-sm btn-primary nav-cta">Get Started</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ===================================================================
+         HERO SECTION
+         =================================================================== -->
+    <section id="home" class="hero">
+      <!-- Subtle decorative background layers (pure CSS) -->
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <!-- Hero Text Column -->
+        <div class="hero-content">
+          <p class="eyebrow eyebrow-light">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Modern Technology Partner
+          </p>
+          <h1 class="hero-title">Build a Smarter Digital Future</h1>
+          <p class="hero-description">
+            TechNova partners with ambitious startups and enterprises to engineer fast web platforms, intuitive user experiences, and resilient digital solutions that turn complex ideas into measurable growth.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#services" class="btn btn-primary btn-lg">
+              Explore Services
+              <svg class="btn-icon" viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true">
+                <path d="M4.167 10H15.833M15.833 10L10.833 5M15.833 10L10.833 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-outline-light btn-lg">Start a Project</a>
+          </div>
+
+          <!-- Inline Trust Metrics -->
+          <div class="hero-trust" aria-label="Company highlights">
+            <div class="trust-item">
+              <strong class="trust-value">150+</strong>
+              <span class="trust-label">Projects Delivered</span>
+            </div>
+            <span class="trust-divider" aria-hidden="true"></span>
+            <div class="trust-item">
+              <strong class="trust-value">99.9%</strong>
+              <span class="trust-label">System Uptime</span>
+            </div>
+            <span class="trust-divider" aria-hidden="true"></span>
+            <div class="trust-item">
+              <strong class="trust-value">40+</strong>
+              <span class="trust-label">Global Clients</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual Column: Pure HTML/CSS/SVG Dashboard Mockup -->
+        <div class="hero-visual" aria-label="Illustration of a modern cloud analytics and engineering dashboard">
+          <div class="visual-window">
+            <div class="window-bar">
+              <div class="window-dots" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <span class="window-title">technova-cloud / platform-overview</span>
+              <span class="window-status">Live</span>
+            </div>
+
+            <div class="window-body">
+              <!-- Top KPI Cards -->
+              <div class="kpi-row">
+                <div class="kpi-card">
+                  <span class="kpi-label">Active Users</span>
+                  <strong class="kpi-number">48.2K</strong>
+                  <span class="kpi-trend trend-up">+24.6% this month</span>
+                </div>
+                <div class="kpi-card">
+                  <span class="kpi-label">Avg. Response</span>
+                  <strong class="kpi-number">142ms</strong>
+                  <span class="kpi-trend trend-sky">Optimized edge</span>
+                </div>
+              </div>
+
+              <!-- SVG Performance Chart -->
+              <div class="chart-panel">
+                <div class="chart-header">
+                  <span class="chart-title">Platform Throughput</span>
+                  <span class="chart-pill">Last 6 Quarters</span>
+                </div>
+                <svg class="hero-chart" viewBox="0 0 380 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Upward growth trend chart">
+                  <defs>
+                    <linearGradient id="chart-area-grad" x1="190" y1="12" x2="190" y2="112" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#38BDF8" stop-opacity="0.38"/>
+                      <stop offset="1" stop-color="#1D4ED8" stop-opacity="0"/>
+                    </linearGradient>
+                  </defs>
+                  <!-- Subtle grid lines -->
+                  <line x1="0" y1="24" x2="380" y2="24" stroke="rgba(148,163,184,0.16)" stroke-dasharray="4 4"/>
+                  <line x1="0" y1="56" x2="380" y2="56" stroke="rgba(148,163,184,0.16)" stroke-dasharray="4 4"/>
+                  <line x1="0" y1="88" x2="380" y2="88" stroke="rgba(148,163,184,0.16)" stroke-dasharray="4 4"/>
+                  <!-- Area fill -->
+                  <path d="M8 98C46 92 64 78 96 76C128 74 148 56 184 54C220 52 246 34 282 32C318 30 342 18 372 14V112H8V98Z" fill="url(#chart-area-grad)"/>
+                  <!-- Trend line -->
+                  <path d="M8 98C46 92 64 78 96 76C128 74 148 56 184 54C220 52 246 34 282 32C318 30 342 18 372 14" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/>
+                  <!-- Data nodes -->
+                  <circle cx="96" cy="76" r="4" fill="#0F2747" stroke="#60A5FA" stroke-width="2.5"/>
+                  <circle cx="184" cy="54" r="4" fill="#0F2747" stroke="#60A5FA" stroke-width="2.5"/>
+                  <circle cx="282" cy="32" r="4" fill="#0F2747" stroke="#38BDF8" stroke-width="2.5"/>
+                  <circle cx="372" cy="14" r="5" fill="#38BDF8" stroke="#FFFFFF" stroke-width="2"/>
+                </svg>
+              </div>
+
+              <!-- Deployment Readiness Bars -->
+              <div class="status-list">
+                <div class="status-item">
+                  <div class="status-meta">
+                    <span>Frontend Architecture</span>
+                    <span>98%</span>
+                  </div>
+                  <div class="progress-track">
+                    <div class="progress-fill" style="width: 98%;"></div>
+                  </div>
+                </div>
+                <div class="status-item">
+                  <div class="status-meta">
+                    <span>UX Accessibility Score</span>
+                    <span>96%</span>
+                  </div>
+                  <div class="progress-track">
+                    <div class="progress-fill progress-fill-sky" style="width: 96%;"></div>
+                  </div>
+                </div>
+                <div class="status-item">
+                  <div class="status-meta">
+                    <span>Cloud Security Audit</span>
+                    <span>100%</span>
+                  </div>
+                  <div class="progress-track">
+                    <div class="progress-fill progress-fill-bright" style="width: 100%;"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dashboard Highlight Badges -->
+          <div class="hero-badges-row">
+            <div class="floating-badge">
+              <span class="floating-icon" aria-hidden="true">
+                <svg viewBox="0 0 20 20" width="18" height="18" fill="none">
+                  <path d="M10 2L12.6 7.3L18.4 8.1L14.2 12.2L15.2 18L10 15.2L4.8 18L5.8 12.2L1.6 8.1L7.4 7.3L10 2Z" stroke="#38BDF8" stroke-width="1.8" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <div>
+                <strong>4.9 / 5.0</strong>
+                <span>Client Rating</span>
+              </div>
+            </div>
+
+            <div class="floating-badge">
+              <span class="floating-icon floating-icon-blue" aria-hidden="true">
+                <svg viewBox="0 0 20 20" width="18" height="18" fill="none">
+                  <path d="M16.5 5.5L8.25 13.75L4 9.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <div>
+                <strong>Zero Downtime</strong>
+                <span>Release Verified</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         ABOUT US SECTION
+         =================================================================== -->
+    <section id="about" class="section about">
+      <div class="container">
+        <div class="about-grid">
+          <!-- Visual Showcase Column -->
+          <div class="about-visual">
+            <div class="about-card-main">
+              <!-- Abstract Geometric Network Illustration (Inline SVG) -->
+              <svg class="about-svg" viewBox="0 0 420 260" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Connected technology architecture diagram">
+                <defs>
+                  <linearGradient id="node-grad" x1="0" y1="0" x2="1" y2="1">
+                    <stop stop-color="#38BDF8"/>
+                    <stop offset="1" stop-color="#2563EB"/>
+                  </linearGradient>
+                </defs>
+                <rect width="420" height="260" rx="14" fill="#0B1D36"/>
+                <!-- Concentric subtle orbits -->
+                <circle cx="210" cy="130" r="98" stroke="rgba(96,165,250,0.16)" stroke-width="1.5" stroke-dasharray="6 6"/>
+                <circle cx="210" cy="130" r="64" stroke="rgba(56,189,248,0.22)" stroke-width="1.5"/>
+                <!-- Connecting lines -->
+                <line x1="210" y1="130" x2="88" y2="70" stroke="rgba(96,165,250,0.45)" stroke-width="1.8"/>
+                <line x1="210" y1="130" x2="332" y2="66" stroke="rgba(96,165,250,0.45)" stroke-width="1.8"/>
+                <line x1="210" y1="130" x2="78" y2="188" stroke="rgba(96,165,250,0.45)" stroke-width="1.8"/>
+                <line x1="210" y1="130" x2="342" y2="192" stroke="rgba(96,165,250,0.45)" stroke-width="1.8"/>
+                <line x1="88" y1="70" x2="332" y2="66" stroke="rgba(148,163,184,0.18)" stroke-width="1.2"/>
+                <line x1="78" y1="188" x2="342" y2="192" stroke="rgba(148,163,184,0.18)" stroke-width="1.2"/>
+                <!-- Central Hub Node -->
+                <circle cx="210" cy="130" r="32" fill="url(#node-grad)"/>
+                <path d="M198 124H222M210 124V142" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+                <circle cx="210" cy="116" r="2.6" fill="#BAE6FD"/>
+                <!-- Satellite Nodes -->
+                <g>
+                  <rect x="46" y="48" width="84" height="44" rx="10" fill="#132D52" stroke="#2563EB" stroke-opacity="0.65"/>
+                  <text x="88" y="67" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="600">Web Apps</text>
+                  <text x="88" y="82" text-anchor="middle" fill="#7DD3FC" font-family="Segoe UI, sans-serif" font-size="9">Scalable Core</text>
+                </g>
+                <g>
+                  <rect x="290" y="44" width="84" height="44" rx="10" fill="#132D52" stroke="#2563EB" stroke-opacity="0.65"/>
+                  <text x="332" y="63" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="600">UI / UX</text>
+                  <text x="332" y="78" text-anchor="middle" fill="#7DD3FC" font-family="Segoe UI, sans-serif" font-size="9">Design Systems</text>
+                </g>
+                <g>
+                  <rect x="36" y="166" width="84" height="44" rx="10" fill="#132D52" stroke="#2563EB" stroke-opacity="0.65"/>
+                  <text x="78" y="185" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="600">Cloud Ops</text>
+                  <text x="78" y="200" text-anchor="middle" fill="#7DD3FC" font-family="Segoe UI, sans-serif" font-size="9">High Availability</text>
+                </g>
+                <g>
+                  <rect x="300" y="170" width="84" height="44" rx="10" fill="#132D52" stroke="#2563EB" stroke-opacity="0.65"/>
+                  <text x="342" y="189" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="600">Strategy</text>
+                  <text x="342" y="204" text-anchor="middle" fill="#7DD3FC" font-family="Segoe UI, sans-serif" font-size="9">Digital Growth</text>
+                </g>
+              </svg>
+
+              <div class="about-highlights-row">
+                <div class="mini-highlight">
+                  <strong class="mini-highlight-num">10+</strong>
+                  <span>Years of engineering excellence</span>
+                </div>
+                <div class="mini-highlight mini-highlight-accent">
+                  <strong class="mini-highlight-num">100%</strong>
+                  <span>Custom, maintainable code</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- About Text Column -->
+          <div class="about-content">
+            <p class="eyebrow">About TechNova</p>
+            <h2 class="section-title">Engineering Digital Products That Scale With You</h2>
+            <p class="section-lead">
+              Founded by engineers and product designers, TechNova helps forward-thinking organizations modernize their digital footprint with clean architecture and purposeful design.
+            </p>
+            <p class="body-text">
+              We believe technology should simplify complexity, not add to it. From initial strategy to production deployment, our multidisciplinary team collaborates closely with stakeholders to deliver secure, fast, and accessible solutions built to last.
+            </p>
+
+            <!-- Value Pillars -->
+            <ul class="about-pillars">
+              <li class="pillar-item">
+                <span class="pillar-check" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" width="14" height="14" fill="none">
+                    <path d="M16.25 5.625L8.125 13.75L4.375 10" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <div>
+                  <strong>Human-Centered Design</strong>
+                  <span>Every interface is crafted for clarity, accessibility, and effortless user journeys.</span>
+                </div>
+              </li>
+              <li class="pillar-item">
+                <span class="pillar-check" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" width="14" height="14" fill="none">
+                    <path d="M16.25 5.625L8.125 13.75L4.375 10" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <div>
+                  <strong>Performance &amp; Security First</strong>
+                  <span>Semantic standards, responsive layouts, and reliable engineering baked in from day one.</span>
+                </div>
+              </li>
+              <li class="pillar-item">
+                <span class="pillar-check" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" width="14" height="14" fill="none">
+                    <path d="M16.25 5.625L8.125 13.75L4.375 10" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <div>
+                  <strong>Transparent Collaboration</strong>
+                  <span>Clear milestones, honest communication, and dedicated support beyond launch.</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Company Metrics Strip -->
+        <div class="stats-strip" aria-label="TechNova key metrics">
+          <div class="stat-box">
+            <strong class="stat-number">150+</strong>
+            <span class="stat-label">Solutions Launched</span>
+          </div>
+          <div class="stat-box">
+            <strong class="stat-number">98%</strong>
+            <span class="stat-label">Client Retention Rate</span>
+          </div>
+          <div class="stat-box">
+            <strong class="stat-number">12+</strong>
+            <span class="stat-label">Industries Served</span>
+          </div>
+          <div class="stat-box">
+            <strong class="stat-number">24/7</strong>
+            <span class="stat-label">Dedicated Support</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SERVICES SECTION
+         Three core service cards in a responsive CSS Grid
+         =================================================================== -->
+    <section id="services" class="section services">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Our Services</p>
+          <h2 class="section-title">Technology Solutions Built for Growth</h2>
+          <p class="section-subtitle">
+            From high-converting web platforms to complete digital transformation, our core services help you innovate with speed and confidence.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service Card 1: Web Development -->
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 28 28" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M9.5 9.5L4 14L9.5 18.5M18.5 9.5L24 14L18.5 18.5M15.8 6L12.2 22" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Web Development</h3>
+            <p class="service-text">
+              We build fast, responsive, and standards-compliant websites and web applications tailored to your business goals and optimized across every device.
+            </p>
+            <ul class="service-features">
+              <li>Responsive HTML5, CSS3 &amp; Modern Architectures</li>
+              <li>Custom Business Websites &amp; Landing Pages</li>
+              <li>Performance, SEO &amp; Accessibility Optimization</li>
+            </ul>
+            <a href="#contact" class="service-link">
+              Request a quote
+              <svg viewBox="0 0 18 18" width="16" height="16" fill="none" aria-hidden="true">
+                <path d="M3.75 9H14.25M14.25 9L9.75 4.5M14.25 9L9.75 13.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </article>
+
+          <!-- Service Card 2: UI/UX Design (Featured) -->
+          <article class="service-card service-card-featured">
+            <span class="featured-tag">Most Popular</span>
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 28 28" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="4" y="4" width="9" height="9" rx="2.5" stroke="currentColor" stroke-width="2.1"/>
+                <rect x="15" y="4" width="9" height="6" rx="2.2" stroke="currentColor" stroke-width="2.1"/>
+                <rect x="4" y="15" width="9" height="9" rx="2.5" stroke="currentColor" stroke-width="2.1"/>
+                <rect x="15" y="12.5" width="9" height="11.5" rx="2.5" stroke="currentColor" stroke-width="2.1"/>
+              </svg>
+            </div>
+            <h3 class="service-title">UI/UX Design</h3>
+            <p class="service-text">
+              Research-driven interfaces and cohesive design systems that elevate user satisfaction, strengthen brand trust, and drive higher conversion rates.
+            </p>
+            <ul class="service-features">
+              <li>User Research, Flows &amp; Wireframing</li>
+              <li>Visual Interface Design &amp; Prototyping</li>
+              <li>Reusable Design Systems &amp; Brand Consistency</li>
+            </ul>
+            <a href="#contact" class="service-link">
+              Explore design process
+              <svg viewBox="0 0 18 18" width="16" height="16" fill="none" aria-hidden="true">
+                <path d="M3.75 9H14.25M14.25 9L9.75 4.5M14.25 9L9.75 13.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </article>
+
+          <!-- Service Card 3: Digital Solutions -->
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 28 28" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M7.5 19.5H20.5C22.985 19.5 25 17.485 25 15C25 12.718 23.3 10.834 21.096 10.541C20.558 6.844 17.375 4 13.52 4C9.588 4 6.357 6.953 5.915 10.768C4.244 11.411 3 13.028 3 14.95C3 17.463 5.015 19.5 7.5 19.5Z" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/>
+                <path d="M10 23.5H18" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+                <path d="M14 19.5V23.5" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Digital Solutions</h3>
+            <p class="service-text">
+              End-to-end digital modernization, cloud readiness, and smart workflow solutions designed to streamline operations and unlock long-term efficiency.
+            </p>
+            <ul class="service-features">
+              <li>Cloud Strategy &amp; Platform Modernization</li>
+              <li>Process Automation &amp; System Integration</li>
+              <li>Analytics, Consulting &amp; Technical Roadmaps</li>
+            </ul>
+            <a href="#contact" class="service-link">
+              Plan your roadmap
+              <svg viewBox="0 0 18 18" width="16" height="16" fill="none" aria-hidden="true">
+                <path d="M3.75 9H14.25M14.25 9L9.75 4.5M14.25 9L9.75 13.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </article>
+        </div>
+
+        <!-- Compact 4-Step Delivery Strip -->
+        <div class="process-banner" aria-label="Our four-step delivery workflow">
+          <div class="process-step">
+            <span class="process-num">01</span>
+            <div>
+              <strong>Discover</strong>
+              <p>Align on goals, users &amp; scope</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <span class="process-num">02</span>
+            <div>
+              <strong>Design</strong>
+              <p>Craft intuitive, scalable UI</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <span class="process-num">03</span>
+            <div>
+              <strong>Build</strong>
+              <p>Deliver clean, resilient code</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <span class="process-num">04</span>
+            <div>
+              <strong>Scale</strong>
+              <p>Launch, measure &amp; optimize</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         CONTACT SECTION
+         Two-column layout with company details and accessible HTML5 form
+         =================================================================== -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <div class="contact-grid">
+          <!-- Contact Information Panel -->
+          <div class="contact-info">
+            <p class="eyebrow eyebrow-light">Get In Touch</p>
+            <h2 class="contact-heading">Ready to Transform Your Business?</h2>
+            <p class="contact-copy">
+              Tell us about your vision, timeline, or technical challenge. Our team will review your message and respond with clear next steps within one business day.
+            </p>
+
+            <ul class="info-list">
+              <li class="info-item">
+                <span class="info-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
+                    <rect x="3" y="5" width="18" height="14" rx="2.5" stroke="currentColor" stroke-width="1.9"/>
+                    <path d="M3.5 7L12 13L20.5 7" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <div>
+                  <span class="info-label">Email Us</span>
+                  <a href="mailto:hello@technova.io" class="info-value">hello@technova.io</a>
+                </div>
+              </li>
+              <li class="info-item">
+                <span class="info-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
+                    <path d="M5.5 4H9L10.8 8.5L8.6 10.1C9.8 12.6 11.4 14.2 13.9 15.4L15.5 13.2L20 15V18.5C20 19.6 19.1 20.5 18 20.5C10.5 20 4 13.5 3.5 6C3.5 4.9 4.4 4 5.5 4Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <div>
+                  <span class="info-label">Call Us</span>
+                  <a href="tel:+15552348910" class="info-value">+1 (555) 234-8910</a>
+                </div>
+              </li>
+              <li class="info-item">
+                <span class="info-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
+                    <path d="M12 21C12 21 19 14.8 19 9.5C19 5.634 15.866 2.5 12 2.5C8.134 2.5 5 5.634 5 9.5C5 14.8 12 21 12 21Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+                    <circle cx="12" cy="9.5" r="2.5" stroke="currentColor" stroke-width="1.9"/>
+                  </svg>
+                </span>
+                <div>
+                  <span class="info-label">Visit Our Office</span>
+                  <span class="info-value">450 Innovation Way, Austin, TX 78701</span>
+                </div>
+              </li>
+            </ul>
+
+            <div class="response-pill">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              Average response time: under 24 hours
+            </div>
+          </div>
+
+          <!-- Contact Form Card -->
+          <div class="contact-form-card">
+            <h3 class="form-title">Send Us a Message</h3>
+            <p class="form-subtitle">Fill out the details below and a specialist will get back to you shortly.</p>
+
+            <form class="contact-form" action="#contact" method="get">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="full-name">Full Name <span class="req" aria-hidden="true">*</span></label>
+                  <input
+                    type="text"
+                    id="full-name"
+                    name="full_name"
+                    placeholder="Alex Morgan"
+                    autocomplete="name"
+                    required
+                  >
+                </div>
+                <div class="form-group">
+                  <label for="email">Work Email <span class="req" aria-hidden="true">*</span></label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="alex@company.com"
+                    autocomplete="email"
+                    required
+                  >
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="company">Company Name</label>
+                  <input
+                    type="text"
+                    id="company"
+                    name="company"
+                    placeholder="Your organization"
+                    autocomplete="organization"
+                  >
+                </div>
+                <div class="form-group">
+                  <label for="service">Service Interest <span class="req" aria-hidden="true">*</span></label>
+                  <select id="service" name="service" required>
+                    <option value="" disabled selected>Select a service</option>
+                    <option value="web-development">Web Development</option>
+                    <option value="ui-ux-design">UI/UX Design</option>
+                    <option value="digital-solutions">Digital Solutions</option>
+                    <option value="general-inquiry">General Inquiry</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Project Details <span class="req" aria-hidden="true">*</span></label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  placeholder="Share your project goals, target timeline, or any specific requirements..."
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg btn-block">
+                Send Message
+                <svg class="btn-icon" viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true">
+                  <path d="M18 2L9 11M18 2L12.5 18L9 11M18 2L2 7.5L9 11" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+
+              <p class="form-note">
+                Static HTML5/CSS3 form design &mdash; connect a backend endpoint or form service to process live submissions.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       FOOTER
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand Column -->
+        <div class="footer-brand">
+          <a href="#home" class="brand brand-footer" aria-label="TechNova Home">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 36 36" width="34" height="34" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="36" height="36" rx="10" fill="url(#technova-footer-grad)"/>
+                <path d="M10 13.5H26M18 13.5V25.5" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
+                <path d="M13 22.5L18 17.5L23 22.5" stroke="#7DD3FC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="18" cy="10.2" r="1.8" fill="#7DD3FC"/>
+                <defs>
+                  <linearGradient id="technova-footer-grad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#2563EB"/>
+                    <stop offset="1" stop-color="#1E3A8A"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </span>
+            <span class="brand-text">Tech<span>Nova</span></span>
+          </a>
+          <p class="footer-description">
+            Designing and engineering modern web experiences, user-focused products, and scalable digital solutions for ambitious teams worldwide.
+          </p>
+
+          <!-- Social Media Links -->
+          <div class="social-links" aria-label="Social media links">
+            <a href="https://www.linkedin.com" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="TechNova on LinkedIn">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5C4.14 3.5 3.25 4.39 3.25 5.5C3.25 6.6 4.14 7.5 5.25 7.5C6.35 7.5 7.25 6.6 7.25 5.5C7.25 4.39 6.35 3.5 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.16 8.22C14.37 8.22 13.48 9.2 13.02 9.93V8.5H9.65C9.7 9.48 9.65 19.5 9.65 19.5H13.02V13.36C13.02 13.02 13.05 12.69 13.15 12.45C13.42 11.78 14.03 11.09 15.07 11.09C16.41 11.09 17.06 12.11 17.06 13.6V19.5H20.44V13.02Z"/>
+              </svg>
+            </a>
+            <a href="https://github.com" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="TechNova on GitHub">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M12 2.25C6.615 2.25 2.25 6.615 2.25 12C2.25 16.308 5.044 19.963 8.918 21.253C9.406 21.343 9.584 21.042 9.584 20.783C9.584 20.551 9.575 19.938 9.571 19.124C6.858 19.713 6.286 17.817 6.286 17.817C5.842 16.69 5.203 16.39 5.203 16.39C4.318 15.785 5.27 15.797 5.27 15.797C6.248 15.866 6.763 16.802 6.763 16.802C7.632 18.291 9.043 17.861 9.6 17.612C9.688 16.982 9.94 16.552 10.219 16.308C8.053 16.062 5.776 15.225 5.776 11.49C5.776 10.426 6.156 9.556 6.779 8.874C6.678 8.628 6.344 7.638 6.874 6.298C6.874 6.298 7.692 6.036 9.555 7.297C10.333 7.081 11.167 6.973 11.996 6.969C12.824 6.973 13.659 7.081 14.438 7.297C16.3 6.036 17.116 6.298 17.116 6.298C17.648 7.638 17.314 8.628 17.213 8.874C17.837 9.556 18.215 10.426 18.215 11.49C18.215 15.234 15.934 16.059 13.762 16.3C14.112 16.601 14.423 17.196 14.423 18.106C14.423 19.41 14.411 20.462 14.411 20.783C14.411 21.044 14.587 21.348 15.082 21.252C18.953 19.96 21.745 16.306 21.745 12C21.745 6.615 17.385 2.25 12 2.25Z"/>
+              </svg>
+            </a>
+            <a href="https://x.com" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="TechNova on X">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true">
+                <path d="M18.244 2.25H21.552L14.325 10.51L22.827 21.75H16.17L10.956 14.933L4.99 21.75H1.68L9.41 12.915L1.254 2.25H8.08L12.793 8.481L18.244 2.25ZM17.083 19.77H18.916L7.084 4.126H5.117L17.083 19.77Z"/>
+              </svg>
+            </a>
+            <a href="https://www.instagram.com" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="TechNova on Instagram">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links Column -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Company</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Services Links Column -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Services</h4>
+          <ul class="footer-links">
+            <li><a href="#services">Web Development</a></li>
+            <li><a href="#services">UI/UX Design</a></li>
+            <li><a href="#services">Digital Solutions</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Summary Column -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Contact</h4>
+          <ul class="footer-contact-list">
+            <li><a href="mailto:hello@technova.io">hello@technova.io</a></li>
+            <li><a href="tel:+15552348910">+1 (555) 234-8910</a></li>
+            <li>450 Innovation Way<br>Austin, TX 78701</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Footer Bottom Bar -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 TechNova Solutions. All rights reserved.</p>
+        <a href="#home" class="back-to-top">
+          Back to top
+          <svg viewBox="0 0 18 18" width="15" height="15" fill="none" aria-hidden="true">
+            <path d="M9 14.25V3.75M9 3.75L4.5 8.25M9 3.75L13.5 8.25" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

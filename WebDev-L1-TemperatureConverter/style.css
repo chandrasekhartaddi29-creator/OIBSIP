@@ -1,0 +1,709 @@
+/* =========================================================================
+   Temperature Converter — Stylesheet
+   Oasis Infobyte Web Development Internship — Level 1, Task 3
+   Pure CSS3 | Responsive Desktop & Mobile | Zero External Frameworks
+   ========================================================================= */
+
+/* -------------------------------------------------------------------------
+   1. DESIGN TOKENS
+   ------------------------------------------------------------------------- */
+:root {
+  /* Core Palette */
+  --bg-page: #f2f6fb;
+  --surface: #ffffff;
+  --surface-subtle: #f7faff;
+  --border: #dce6f2;
+  --border-strong: #c2d3e8;
+
+  --navy-900: #0f1f38;
+  --slate-700: #334155;
+  --slate-500: #64748b;
+  --slate-400: #94a3b8;
+
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+  --primary-soft: rgba(37, 99, 235, 0.12);
+
+  /* Thermal Feedback Colors */
+  --thermal-cold: #0284c7;
+  --thermal-mild: #0d9488;
+  --thermal-warm: #d97706;
+  --thermal-hot: #dc2626;
+  --thermal-active: var(--primary);
+
+  /* Error Styling */
+  --error-bg: #fef2f2;
+  --error-border: #fca5a5;
+  --error-text: #b91c1c;
+
+  /* Typography */
+  --font-sans: "Segoe UI", -apple-system, BlinkMacSystemFont, "Roboto", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "Cascadia Code", "Fira Code", Consolas, "Courier New", monospace;
+
+  /* Sizing & Shadows */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 20px 50px rgba(15, 31, 56, 0.08);
+  --shadow-sm: 0 4px 14px rgba(15, 31, 56, 0.05);
+  --shadow-primary: 0 10px 24px rgba(37, 99, 235, 0.25);
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* -------------------------------------------------------------------------
+   2. RESET & BASE STYLES
+   ------------------------------------------------------------------------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.55;
+  color: var(--slate-700);
+  background-color: var(--bg-page);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 3px solid rgba(37, 99, 235, 0.45);
+  outline-offset: 2px;
+}
+
+/* Screen-reader only utility */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* -------------------------------------------------------------------------
+   3. PAGE SHELL & AMBIENT BACKDROP
+   ------------------------------------------------------------------------- */
+.app-shell {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(1.75rem, 4vw, 3rem) 1.25rem;
+  overflow: hidden;
+}
+
+.bg-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(90px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.bg-orb-cool {
+  top: -120px;
+  left: -100px;
+  width: 420px;
+  height: 420px;
+  background-color: rgba(56, 189, 248, 0.24);
+}
+
+.bg-orb-warm {
+  right: -110px;
+  bottom: -140px;
+  width: 400px;
+  height: 400px;
+  background-color: rgba(251, 146, 60, 0.16);
+}
+
+.app-container {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 620px);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* -------------------------------------------------------------------------
+   4. HEADER
+   ------------------------------------------------------------------------- */
+.app-header {
+  text-align: center;
+}
+
+.badge {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  padding: 0.3rem 0.85rem;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--primary);
+  background-color: rgba(37, 99, 235, 0.09);
+  border: 1px solid rgba(37, 99, 235, 0.18);
+  border-radius: var(--radius-pill);
+}
+
+.app-title {
+  font-size: clamp(1.9rem, 4.5vw, 2.55rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  color: var(--navy-900);
+}
+
+.app-subtitle {
+  margin-top: 0.65rem;
+  font-size: 1rem;
+  color: var(--slate-500);
+}
+
+/* -------------------------------------------------------------------------
+   5. CONVERTER CARD & FORM
+   ------------------------------------------------------------------------- */
+.converter-card {
+  padding: clamp(1.5rem, 3.8vw, 2.25rem);
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.converter-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.42rem;
+  min-width: 0;
+}
+
+.field-label {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--navy-900);
+}
+
+/* Temperature Input with Inline Unit Chip */
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.temp-input {
+  width: 100%;
+  padding: 0.9rem 3.5rem 0.9rem 1rem;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--navy-900);
+  background-color: var(--surface-subtle);
+  border: 1.5px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  transition: border-color 0.2s var(--ease), box-shadow 0.2s var(--ease), background-color 0.2s var(--ease);
+}
+
+.temp-input::placeholder {
+  font-weight: 400;
+  color: var(--slate-400);
+}
+
+.temp-input:hover {
+  border-color: var(--primary);
+}
+
+.temp-input:focus {
+  outline: none;
+  background-color: var(--surface);
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px var(--primary-soft);
+}
+
+.temp-input.is-invalid {
+  border-color: var(--error-text);
+  background-color: #fffafa;
+}
+
+.temp-input.is-invalid:focus {
+  box-shadow: 0 0 0 4px rgba(185, 28, 28, 0.14);
+}
+
+.input-unit-chip {
+  position: absolute;
+  right: 0.65rem;
+  padding: 0.25rem 0.55rem;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--primary);
+  background-color: rgba(37, 99, 235, 0.1);
+  border-radius: 6px;
+  pointer-events: none;
+}
+
+/* From / Swap / To Row */
+.unit-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: end;
+  gap: 0.8rem;
+}
+
+.unit-select {
+  width: 100%;
+  padding: 0.82rem 0.9rem;
+  font-weight: 600;
+  color: var(--navy-900);
+  background-color: var(--surface-subtle);
+  border: 1.5px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: border-color 0.2s var(--ease), box-shadow 0.2s var(--ease);
+}
+
+.unit-select:hover {
+  border-color: var(--primary);
+}
+
+.unit-select:focus {
+  outline: none;
+  background-color: var(--surface);
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px var(--primary-soft);
+}
+
+.swap-btn {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  color: var(--primary);
+  background-color: var(--surface-subtle);
+  border: 1.5px solid var(--border-strong);
+  border-radius: 50%;
+  transition: transform 0.28s var(--ease), background-color 0.2s var(--ease), color 0.2s var(--ease), border-color 0.2s var(--ease);
+}
+
+.swap-btn:hover {
+  color: var(--surface);
+  background-color: var(--primary);
+  border-color: var(--primary);
+  transform: rotate(180deg);
+}
+
+/* Friendly Error Banner */
+.error-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding: 0.82rem 1rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--error-text);
+  background-color: var(--error-bg);
+  border: 1px solid var(--error-border);
+  border-radius: var(--radius-sm);
+  animation: shake 0.28s ease;
+}
+
+.error-box[hidden] {
+  display: none;
+}
+
+.error-box svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  75% { transform: translateX(5px); }
+}
+
+/* Action Buttons */
+.button-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: 0.85rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.9rem 1.35rem;
+  font-size: 0.98rem;
+  font-weight: 700;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid transparent;
+  transition: transform 0.18s var(--ease), box-shadow 0.2s var(--ease), background-color 0.2s var(--ease), border-color 0.2s var(--ease);
+}
+
+.btn-primary {
+  color: var(--surface);
+  background: linear-gradient(135deg, var(--primary), var(--primary-hover));
+  box-shadow: var(--shadow-primary);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(37, 99, 235, 0.34);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+.btn-secondary {
+  color: var(--navy-900);
+  background-color: var(--surface-subtle);
+  border-color: var(--border-strong);
+}
+
+.btn-secondary:hover {
+  background-color: #e8f0fc;
+  border-color: var(--primary);
+}
+
+/* -------------------------------------------------------------------------
+   6. RESULT PANEL & THERMOMETER VISUAL
+   ------------------------------------------------------------------------- */
+.result-panel {
+  display: flex;
+  align-items: center;
+  gap: 1.35rem;
+  padding: 1.35rem 1.45rem;
+  background-color: var(--surface-subtle);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-md);
+  transition: border-color 0.3s var(--ease), background-color 0.3s var(--ease);
+}
+
+/* Thermal State Colors */
+.result-panel[data-thermal="cold"] {
+  --thermal-active: var(--thermal-cold);
+  background-color: #f0f9ff;
+  border-color: #bae6fd;
+}
+
+.result-panel[data-thermal="mild"] {
+  --thermal-active: var(--thermal-mild);
+  background-color: #f0fdfa;
+  border-color: #99f6e4;
+}
+
+.result-panel[data-thermal="warm"] {
+  --thermal-active: var(--thermal-warm);
+  background-color: #fffbeb;
+  border-color: #fde68a;
+}
+
+.result-panel[data-thermal="hot"] {
+  --thermal-active: var(--thermal-hot);
+  background-color: #fef2f2;
+  border-color: #fecaca;
+}
+
+/* CSS Thermometer */
+.thermometer-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.thermometer-tube {
+  position: relative;
+  width: 14px;
+  height: 74px;
+  padding: 2px;
+  background-color: #e2e8f0;
+  border: 1px solid #cbd5e1;
+  border-bottom: none;
+  border-radius: 999px 999px 0 0;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+.thermometer-fill {
+  width: 100%;
+  height: 36%;
+  border-radius: 999px 999px 0 0;
+  background-color: var(--thermal-active);
+  transition: height 0.45s var(--ease), background-color 0.3s var(--ease);
+}
+
+.thermometer-bulb {
+  width: 26px;
+  height: 26px;
+  margin-top: -4px;
+  border-radius: 50%;
+  background-color: var(--thermal-active);
+  border: 3px solid var(--surface);
+  box-shadow: 0 2px 8px rgba(15, 31, 56, 0.16);
+  transition: background-color 0.3s var(--ease);
+}
+
+.result-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.result-equation {
+  font-size: 0.9rem;
+  color: var(--slate-500);
+}
+
+.result-value {
+  margin-top: 0.15rem;
+  font-size: clamp(1.95rem, 5vw, 2.55rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  color: var(--navy-900);
+  word-break: break-word;
+}
+
+.result-panel:not(.is-empty) .result-value {
+  color: var(--thermal-active);
+}
+
+.result-formula {
+  margin-top: 0.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--slate-500);
+}
+
+/* All 3 Scales Row */
+.scales-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.6rem;
+  margin-top: 1rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid rgba(15, 31, 56, 0.08);
+}
+
+.scales-summary[hidden] {
+  display: none;
+}
+
+.scale-pill {
+  padding: 0.45rem 0.6rem;
+  background-color: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(15, 31, 56, 0.08);
+  border-radius: 8px;
+  text-align: center;
+}
+
+.scale-name {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--slate-500);
+}
+
+.scale-pill strong {
+  display: block;
+  margin-top: 0.1rem;
+  font-size: 0.88rem;
+  color: var(--navy-900);
+}
+
+/* -------------------------------------------------------------------------
+   7. QUICK REFERENCE CARD
+   ------------------------------------------------------------------------- */
+.reference-card {
+  padding: 1.25rem 1.4rem;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.reference-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.4rem;
+  margin-bottom: 0.9rem;
+}
+
+.reference-header h2 {
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: var(--navy-900);
+}
+
+.reference-header p {
+  font-size: 0.8rem;
+  color: var(--slate-500);
+}
+
+.preset-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+
+.preset-btn {
+  padding: 0.65rem 0.5rem;
+  background-color: var(--surface-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  text-align: center;
+  transition: transform 0.18s var(--ease), border-color 0.2s var(--ease), background-color 0.2s var(--ease);
+}
+
+.preset-btn:hover {
+  transform: translateY(-2px);
+  border-color: var(--primary);
+  background-color: #ebf3ff;
+}
+
+.preset-label {
+  display: block;
+  font-size: 0.72rem;
+  color: var(--slate-500);
+}
+
+.preset-temp {
+  display: block;
+  margin-top: 0.15rem;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--navy-900);
+}
+
+/* -------------------------------------------------------------------------
+   8. FOOTER
+   ------------------------------------------------------------------------- */
+.app-footer {
+  text-align: center;
+  font-size: 0.84rem;
+  color: var(--slate-500);
+}
+
+/* -------------------------------------------------------------------------
+   9. RESPONSIVE MEDIA QUERIES
+   ------------------------------------------------------------------------- */
+@media (max-width: 580px) {
+  .unit-row {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .swap-btn {
+    justify-self: center;
+    transform: rotate(90deg);
+  }
+
+  .swap-btn:hover {
+    transform: rotate(270deg);
+  }
+
+  .button-row {
+    grid-template-columns: 1fr;
+  }
+
+  .result-panel {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .thermometer-wrap {
+    flex-direction: row-reverse;
+    align-items: center;
+  }
+
+  .thermometer-tube {
+    width: 110px;
+    height: 14px;
+    border-left: none;
+    border-bottom: 1px solid #cbd5e1;
+    border-radius: 0 999px 999px 0;
+    align-items: center;
+  }
+
+  .thermometer-fill {
+    width: 36%;
+    height: 100%;
+    border-radius: 0 999px 999px 0;
+  }
+
+  .thermometer-bulb {
+    margin-top: 0;
+    margin-right: -4px;
+  }
+
+  .scales-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .preset-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .preset-grid .preset-btn:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Reduced Motion Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
